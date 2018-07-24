@@ -58,10 +58,5 @@ User Roles:
   * SAM (Shift Manager) - Approves schedules
   * RAM (Region Manager) - Changes recommendations
 
-
-## Pages
-  Login page  
-  Registration page  
-
 ## Rules
 No user can create multiple companies
