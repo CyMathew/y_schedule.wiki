@@ -1,4 +1,3 @@
-# Frontend Pages
 
 Pages Planned:
 * Login
