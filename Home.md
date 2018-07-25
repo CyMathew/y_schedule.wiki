@@ -3,7 +3,7 @@
 Due date: Aug. 3, 2017
 <progress min="1" max="100" value="1"></progress>
 ## Team
-Name: Goldman and Zacks ~~Walrus Technologies~~ ~~Aero~~  
+Name: Goldman Zacks ~~Walrus Technologies~~ ~~Aero~~  
 Project Name: Y Schedule  
 Front End: Cyril (Angular, Servlets), Austin (Angular, Pipeline)  
 Backend: Kevin (Hibernate, Pipeline), Salara (Pipeline), Zach (Testing)  
