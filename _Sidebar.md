@@ -3,6 +3,6 @@
 # [Frontend Pages](https://github.com/CyMathew/y_schedule/wiki/Frontend-Pages)  
 [Login Page](https://github.com/CyMathew/y_schedule/wiki/Login-Page)    
 [Registration Page](https://github.com/CyMathew/y_schedule/wiki/Registration-Page)  
-[Employee Page Requirements](https://github.com/CyMathew/y_schedule/wiki/Employee-Schedule-Page-Requirements)  
+[Employee Page](https://github.com/CyMathew/y_schedule/wiki/Employee-Schedule-Page)  
 
 # [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories---Manager)
