@@ -1,7 +1,7 @@
 # [Home](https://github.com/CyMathew/y_schedule/wiki)  
 # [Links](https://github.com/CyMathew/y_schedule/wiki/Links)  
 # [Frontend Pages](https://github.com/CyMathew/y_schedule/wiki/Frontend-Pages)  
-[Login Page Requirements](https://github.com/CyMathew/y_schedule/wiki/Login-Page)    
+[Login Page](https://github.com/CyMathew/y_schedule/wiki/Login-Page)    
 [Employee Page Requirements](https://github.com/CyMathew/y_schedule/wiki/Employee-Schedule-Page-Requirements)  
 
 # [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories---Manager)
