@@ -1,4 +1,5 @@
 # [Home](https://github.com/CyMathew/y_schedule/wiki)  
+[Project Schedule](https://github.com/CyMathew/y_schedule/wiki/Project-Schedule)  
 # [Links](https://github.com/CyMathew/y_schedule/wiki/Links)  
 [Google Drive Folder](https://drive.google.com/drive/folders/1uJnQxURh3ceIod7KME_VYXXCBCnLtJ_U?usp=sharing)  
 [UI Mockup](https://www.figma.com/file/YxKvhVuG9gwxIWCghXFkArTc/Untitled?node-id=0%3A1)  
