@@ -14,3 +14,5 @@ Edit Time sheet - Day
     - [ ] On change, update employees that can work within that range
 - [ ] Manager can update the schedule by clicking "Schedule"
 
+
+Store id is associated with manager
