@@ -3,7 +3,8 @@ Employee:
 	- [ ] Select a day
 	- [ ] Enter start and end time
 	- [ ] Submit for approval
-	Part-time (<= 32 hours) or full-time (> 32 hours)
+	Part-time (<= 32 hours) or full-time (> 32 hours)  
+
 Expected Request Format:
 yyyy-mm-dd hh24:mi:ss.ns"
 
