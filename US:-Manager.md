@@ -1,7 +1,6 @@
 Homepage
 * Shows the time sheet for the current week
 * Manager can click "view time sheets"
-* Manager can 
 
 View Time sheet - Week
 * Manager may navigate forward and backward
