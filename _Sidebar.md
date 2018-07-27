@@ -5,4 +5,5 @@
 [Registration Page](https://github.com/CyMathew/y_schedule/wiki/Registration-Page)  
 [Employee Page](https://github.com/CyMathew/y_schedule/wiki/Employee-Page)  
 
-# [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories---Manager)
+# [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories)
+[US: Manager](https://github.com/CyMathew/y_schedule/wiki/User-Stories---Manager)
