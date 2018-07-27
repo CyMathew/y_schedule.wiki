@@ -15,7 +15,7 @@ Coordinator
 * View past schedules for all employees
 
 Manager:
-*Create the weekly schedules (only times they get are the ones approved by the coordinator)
+* Create the weekly schedules (only times they get are the ones approved by the coordinator)
 * View table of all employees
 * View past schedules for all employees
 * Create new employees
