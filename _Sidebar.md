@@ -6,4 +6,4 @@
 [Employee Page](https://github.com/CyMathew/y_schedule/wiki/Employee-Page)  
 
 # [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories)
-[US: Manager](https://github.com/CyMathew/y_schedule/wiki/User-Stories---Manager)
+[US: Manager](https://github.com/CyMathew/y_schedule/wiki/US:-Manager)
