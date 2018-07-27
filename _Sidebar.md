@@ -7,6 +7,6 @@
 
 # [User Stories](https://github.com/CyMathew/y_schedule/wiki/User-Stories)
 [US: Employee](https://github.com/CyMathew/y_schedule/wiki/US:-Employee)  
-[US: Coordinator](https://github.com/CyMathew/y_schedule/wiki/US:-Coordinator)
+[US: Coordinator](https://github.com/CyMathew/y_schedule/wiki/US:-Coordinator)  
 [US: Manager](https://github.com/CyMathew/y_schedule/wiki/US:-Manager)
 
