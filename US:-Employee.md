@@ -6,7 +6,7 @@ Employee:
 	Part-time (<= 32 hours) or full-time (> 32 hours)  
 
 Expected Request Format:
-yyyy-mm-dd hh24:mi:ss.ns"
+yyyy-mm-dd hh24:mi"
 
 - [ ] Contact Coordinator (can only contact 1 coordinator)
 	- [ ] Write the message
