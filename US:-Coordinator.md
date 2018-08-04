@@ -1,13 +1,13 @@
 Coordinator (1 per store)
-- [ ] See list of employees that made requests
-	- [ ] Click on a row to view full request
-	- [ ] Approve request
-- [ ] Talks to employees
-	- [ ] View list of threads
-	- [ ] Select a conversation thread
-		- [ ] Write the message
-		- [ ] Send the message
-- [ ] View table of all employees
+- [x] See list of employees that made requests
+	- [x] Click on a row to view full request
+	- [x] Approve request
+- [x] Talks to employees
+	- [x] View list of threads
+	- [x] Select a conversation thread
+		- [x] Write the message
+		- [x] Send the message
+- [ ] View table of all employees (stretch)
 	- [ ] Select a row
 	- [ ] View employee profile
 - [ ] View past schedules for all employees (stretch)
